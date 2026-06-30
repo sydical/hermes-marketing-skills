@@ -23,6 +23,7 @@
 | 12 | `referral-program` | 推荐裂变 | 推荐计划设计 |
 | 13 | `churn-prevention` | 流失预防 | 流失预警方案 |
 | 14 | `paid-ads` | 广告投放 | 广告策略+创意 |
+| 15 | `hermes-tweet` | X/Twitter 社媒监听 | 趋势、竞品、发布与互动工作流 |
 
 ---
 
@@ -41,6 +42,10 @@ product-marketing-context（地基）
 ```
 
 **所有技能执行前必读 `product-marketing-context`**，避免每个技能重复输入产品背景信息。
+
+## 可选社媒扩展
+
+`skills/hermes-tweet/` 提供 Hermes Tweet 插件说明，用于 X/Twitter 趋势监听、竞品动态、发布预览和账号安全动作门控。适合在 `content-strategy`、`launch-strategy`、`competitor-profiling` 和 `paid-ads` 工作流中补充实时社媒信号。
 
 ---
 
